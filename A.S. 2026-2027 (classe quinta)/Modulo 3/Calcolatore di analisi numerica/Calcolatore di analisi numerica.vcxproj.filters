@@ -7,20 +7,26 @@
     <Page Include="MainWindow.xaml" />
   </ItemGroup>
   <ItemGroup>
-    <Midl Include="MainWindow.idl"/>
+    <Midl Include="MainWindow.idl" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp" />
-    <ClCompile Include="App.cpp"/>
-    <ClCompile Include="MainWindow.cpp"/>
-    <ClCompile Include="Generated Files\module.g.cpp">
-        <Filter>Generated Files</Filter>
+    <ClCompile Include="$(GeneratedFilesDir)module.g.cpp" />
+    <ClCompile Include="Bisezione.cpp">
+      <Filter>Algoritmi</Filter>
+    </ClCompile>
+    <ClCompile Include="Funzione.cpp">
+      <Filter>Algoritmi</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />
-    <ClCompile Include="App.h"/>
-    <ClCompile Include="MainWindow.h"/>
+    <ClInclude Include="Bisezione.h">
+      <Filter>Algoritmi</Filter>
+    </ClInclude>
+    <ClInclude Include="Funzione.h">
+      <Filter>Algoritmi</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Image Include="Assets\Wide310x150Logo.scale-200.png">
@@ -44,13 +50,30 @@
     <Image Include="Assets\LockScreenLogo.scale-200.png">
       <Filter>Assets</Filter>
     </Image>
+    <Image Include="Assets\Square44x44Logo.targetsize-48_altform-lightunplated.png" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Assets">
       <UniqueIdentifier>{5d5de550-cba9-4970-b2de-4fad2f024fd1}</UniqueIdentifier>
     </Filter>
+    <Filter Include="GUI">
+      <UniqueIdentifier>{c3183a37-7f9d-4e3f-a563-aea48c47e108}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Algoritmi">
+      <UniqueIdentifier>{5169fcaa-da11-4f07-bbef-94201b0c176b}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <Text Include="readme.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="$(MSBuildThisFileDirectory)..\..\natvis\wil.natvis" />
+    <Natvis Include="$(MSBuildThisFileDirectory)..\..\natvis\wil.natstepfilter" />
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="app.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppxManifest Include="Package.appxmanifest" />
   </ItemGroup>
 </Project>

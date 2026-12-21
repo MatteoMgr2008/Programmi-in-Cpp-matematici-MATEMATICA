@@ -4,7 +4,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Calcolatore di analisi numerica.vcxproj">
+  <Project Path="Calcolatore di analisi numerica.vcxproj" Id="5d5de550-cba9-4970-b2de-4fad2f024fd1">
     <Deploy />
   </Project>
 </Solution>
