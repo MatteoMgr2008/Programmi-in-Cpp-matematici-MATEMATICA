@@ -22,12 +22,17 @@
 
 class Bisezione {
 	private:
+		Funzione* funzione; // Puntatore alla funzione da analizzare
 		double a; // Estremo sinistro dell'intervallo
 		double b; // Estremo destro dell'intervallo
+		double c; // Punto medio dell'intervallo
 		double precisioneRisulato; // Precisione desiderata del risultato
+		bool finito;
 		int iterazione;
 	public:
-		Bisezione(double a, double b, double precisioneRisulato);
-		bool startIteration(Funzione* funione, double a,double b, double precisioneRisultato);
+		Bisezione(Funzione* funzione, double a, double b, double precisioneRisultato);
+		bool startIteration(Funzione* funzione, double a, double b, double precisioneRisultato);
 		void nextIteration();
+		bool getFinito() { return finito; }
+		double getC() { return c; }
 };

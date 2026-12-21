@@ -18,6 +18,9 @@
     <ClCompile Include="Funzione.cpp">
       <Filter>Algoritmi</Filter>
     </ClCompile>
+    <ClCompile Include="Secanti.cpp">
+      <Filter>Algoritmi</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />
@@ -25,6 +28,9 @@
       <Filter>Algoritmi</Filter>
     </ClInclude>
     <ClInclude Include="Funzione.h">
+      <Filter>Algoritmi</Filter>
+    </ClInclude>
+    <ClInclude Include="Secanti.h">
       <Filter>Algoritmi</Filter>
     </ClInclude>
   </ItemGroup>

@@ -1,9 +1,13 @@
 <Solution>
   <Configurations>
+    <Platform Name="Any CPU" />
     <Platform Name="ARM64" />
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="../TestBisezione/TestBisezione.vcxproj" Id="61176c00-8a08-43c8-b45a-660c150aa8d0">
+    <Platform Solution="*|ARM64" Project="x64" />
+  </Project>
   <Project Path="Calcolatore di analisi numerica.vcxproj" Id="5d5de550-cba9-4970-b2de-4fad2f024fd1">
     <Deploy />
   </Project>

@@ -1,4 +1,3 @@
-#include "pch.h"
 #include "Funzione.h"
 #include <cmath>
 #include <cctype>
